@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slouma's Portfolio</title>
+
+  <!-- Import Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+  <!-- External CSS stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- =======================
+       NAVIGATION BAR
+  ========================== -->
+  <header>
+    <nav>
+      <ul>
+        <!-- Navigation links to different sections of the page -->
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- =======================
+       HOME SECTION
+  ========================== -->
+  <section id="home">
+    <h1>Welcome to My Portfolio</h1>
+    <p>I'm Slouma Med Karim, a developer focused on building accessible, performant web solutions with a creative touch.</p>
+
+    <!-- Embedded video showcasing work or introduction -->
+    <video width="320" height="240" controls>
+      <source src="video.mp4" type="video/mp4">
+      <!-- Fallback message for unsupported browsers -->
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- =======================
+       ABOUT SECTION
+  ========================== -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>As a developer proficient in HTML, CSS, and JavaScript, I engineer responsive and accessible web solutions that meet modern standards.</p>
+  </section>
+
+  <!-- =======================
+       WORK SECTION
+  ========================== -->
+  <section id="work">
+    <h2>My Work</h2>
+    <!-- List of past projects -->
+    <ul>
+      <li><strong>Project 1:</strong> SmartForm Validator built with JavaScript </li>
+      <li><strong>Project 2:</strong> TaskFlow Automation Dashboard A web-based </li>
+      <li><strong>Project 3:</strong> Responsive Knowledge Portal built with modular components and scalable architecture.</li>
+    </ul>
+  </section>
+
+  <!-- =======================
+       RESUME SECTION
+  ========================== -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <!-- Resume table with semantic structure -->
+    <table>
+      <thead>
+        <tr>
+          <th>Year</th>
+          <th>Position</th>
+          <th>Company</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>2018</td>
+          <td>Frontend Developer</td>
+          <td>National Army Mutual </td>
+        </tr>
+        <tr>
+          <td>2023</td>
+          <td>Junior Web Developer</td>
+          <td>General Directorate of Conscription and Mobilization</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- =======================
+       CONTACT SECTION
+  ========================== -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <!-- Contact form with required fields -->
+    <form action="#" method="post">
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+      <input type="submit" value="Send Message">
+    </form>
+  </section>
+
+  <!-- =======================
+       FOOTER
+  ========================== -->
+  <footer>
+    <p>&copy; 2025 Slouma Med Karim. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
